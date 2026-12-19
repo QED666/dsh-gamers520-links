@@ -1,0 +1,4 @@
+- insert:
+    - id: gamers520-links
+      name: '@local/dsh-gamers520-links'
+      config: {}

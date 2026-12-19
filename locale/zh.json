@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Gamers520 网盘直链",
+    "description": "抓取 520.gamers520.com 资源页，从二维码图片的 data 参数里取出百度、夸克、迅雷网盘直链与提取码。只读：不下载、不登录、不转存。",
+    "detail": "docs/DETAIL.md"
+  }
+}
